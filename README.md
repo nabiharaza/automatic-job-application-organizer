@@ -42,7 +42,7 @@ Jobs are automatically organized in your Downloads folder:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/job-application-organizer.git
+git clone https://github.com/nabiharaza/job-application-organizer.git
 cd job-application-organizer
 ```
 
